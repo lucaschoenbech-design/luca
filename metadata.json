@@ -1,0 +1,5 @@
+{
+  "name": "Live Life Academy Dashboard",
+  "description": "An interactive dashboard for a dance academy, featuring a filterable course schedule, pricing information, and an AI-powered assistant to answer user questions.",
+  "requestFramePermissions": []
+}
